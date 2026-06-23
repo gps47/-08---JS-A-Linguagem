@@ -24,10 +24,10 @@ Pré-requisito: ter o [Node.js](https://nodejs.org/en/) instalado na sua máquin
 
 ```bash
 # 1. Clone este repositório
-git clone <link-do-repositorio>
+git clone <link do repositorio>
 
 # 2. Entre na pasta do projeto
-cd jogo-da-forca
+cd <jogo da forca> - Exemplo de nome
 
 # 3. Instale as dependências
 npm install
