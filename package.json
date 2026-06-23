@@ -1,0 +1,14 @@
+{
+  "name": "jogo-da-forca",
+  "version": "1.0.0",
+  "description": "Jogo da Forca em JavaScript, executado via terminal com Node.js",
+  "main": "forca.js",
+  "scripts": {
+    "start": "node forca.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
